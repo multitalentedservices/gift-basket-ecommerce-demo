@@ -71,7 +71,7 @@ function visualHTML(item, cls) {
   }
   if (src) {
     return '<div class="pvisual ' + (cls || "") + '"><img src="' + src + '" alt="' +
-      escHTML(item.name || "Gift basket") + '" decoding="async"></div>';
+      escHTML(item.alt || ((item.name || "Gift basket") + " — luxury gift basket, hand-packed in Lahore")) + '" loading="lazy" decoding="async"></div>';
   }
   return '<div class="pvisual pvisual--motif ' + (cls || "") + '" role="img" aria-label="' +
     escHTML(item.name || "Gift basket") + '">' + motifSVG(item.motif) + "</div>";
@@ -94,11 +94,11 @@ function productCard(p) {
   const was = p.was ? '<span class="was">' + fmtPKR(p.was) + "</span>" : "";
   return '<article class="pcard reveal">' +
     '<div style="position:relative">' + badge +
-      '<a href="product.html?id=' + p.id + '" aria-label="View ' + p.name + '">' + visualHTML(p, "pvisual--card") + "</a>" +
+      '<a href="product.html?slug=' + (p.slug || p.id) + '" aria-label="View ' + p.name + '">' + visualHTML(p, "pvisual--card") + "</a>" +
     "</div>" +
     '<div class="pcard-body">' +
       '<span class="pcard-cat">' + categoryLabel(p.category) + "</span>" +
-      '<h3><a href="product.html?id=' + p.id + '">' + p.name + "</a></h3>" +
+      '<h3><a href="product.html?slug=' + (p.slug || p.id) + '">' + p.name + "</a></h3>" +
       starsHTML(p.rating, p.reviews) +
       '<p class="pcard-desc">' + p.tagline + "</p>" +
       '<div class="pcard-foot">' +

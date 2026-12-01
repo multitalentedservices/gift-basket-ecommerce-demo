@@ -3,8 +3,8 @@ document.addEventListener("DOMContentLoaded", function () {
   const root = document.getElementById("pd-root");
   if (!root) return;
   const params = new URLSearchParams(window.location.search);
-  const id = params.get("id");
-  const p = PRODUCTS.find(function (x) { return x.id === id; }) || PRODUCTS[0];
+  const id = params.get("slug") || params.get("id");
+  const p = PRODUCTS.find(function (x) { return x.id === id || x.slug === id; }) || PRODUCTS[0];
 
   document.title = p.name + " — The Gilded Basket (Demo)";
   const metaDesc = document.querySelector('meta[name="description"]');

@@ -1,0 +1,116 @@
+/* ============================================================
+   THE GILDED BASKET — Addons (Admin Upgrade)
+   Social proof popup · WhatsApp float · MTS promo hook/modal ·
+   campaign popup · cookie banner · journal · coupon · legal
+   Palette strictly from the house system:
+   cream #FAF7F2 · terracotta #D96B52 · emerald #1E3F32 · charcoal #2C2523
+   ============================================================ */
+
+/* ---------- Social proof popup ---------- */
+.gb-sp{position:fixed;bottom:96px;z-index:120;display:flex;gap:.7rem;align-items:flex-start;width:min(340px,calc(100vw - 2rem));background:var(--paper,#FFFDF8);border:1px solid var(--line,rgba(44,37,35,.14));border-radius:16px;box-shadow:0 18px 40px -18px rgba(44,37,35,.35);padding:.75rem .85rem;opacity:0;transform:translateY(14px);transition:opacity .3s ease,transform .3s ease}
+.gb-sp--left{left:1rem}.gb-sp--right{right:1rem}
+.gb-sp.show{opacity:1;transform:translateY(0)}
+.gb-sp-img{width:52px;height:52px;border-radius:12px;object-fit:cover;flex:none}
+.gb-sp-body{flex:1;min-width:0}
+.gb-sp-text{font-size:.86rem;line-height:1.45;margin:0;color:var(--charcoal)}
+.gb-sp-meta{display:flex;align-items:center;gap:.55rem;margin:.3rem 0 0;font-size:.74rem;color:var(--ink-soft,#5A4F4A)}
+.gb-sp-badge{display:inline-flex;align-items:center;gap:.3rem;color:var(--emerald);font-weight:700}
+.gb-sp-badge svg{width:13px;height:13px}
+.gb-sp-close{flex:none;background:none;border:none;color:var(--ink-soft,#5A4F4A);padding:.15rem;cursor:pointer}
+.gb-sp-close svg{width:15px;height:15px}
+@media (max-width:640px){.gb-sp{bottom:92px}}
+
+/* ---------- WhatsApp float ---------- */
+.gb-wa-float{position:fixed;right:1rem;bottom:1.1rem;z-index:121;display:flex;align-items:center;gap:0;background:#1E3F32;color:#FAF7F2;border-radius:999px;padding:.72rem;box-shadow:0 14px 30px -12px rgba(30,63,50,.55);text-decoration:none;animation:gbWaPulse 2.6s ease-in-out infinite}
+.gb-wa-float svg{width:26px;height:26px;flex:none}
+.gb-wa-label{max-width:0;overflow:hidden;white-space:nowrap;font-weight:650;font-size:.9rem;transition:max-width .35s ease,margin .35s ease}
+.gb-wa-float:hover .gb-wa-label,.gb-wa-float:focus-visible .gb-wa-label{max-width:170px;margin-left:.5rem}
+@keyframes gbWaPulse{0%,100%{box-shadow:0 14px 30px -12px rgba(30,63,50,.55),0 0 0 0 rgba(30,63,50,.35)}50%{box-shadow:0 14px 30px -12px rgba(30,63,50,.55),0 0 0 10px rgba(30,63,50,0)}}
+
+/* ---------- MTS promo hook ---------- */
+.gb-hook{position:fixed;top:0;z-index:110;background:none;border:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;padding:0;font-family:inherit}
+.gb-hook--right{right:86px}.gb-hook--left{left:86px}
+.gb-hook-rope{width:2px;height:44px;background:repeating-linear-gradient(180deg,#8F3A20 0 5px,#D96B52 5px 10px)}
+.gb-hook-charm{position:relative;display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--emerald,#1E3F32);color:#FAF7F2;box-shadow:0 10px 22px -10px rgba(30,63,50,.6);overflow:hidden}
+.gb-hook-charm svg{width:24px;height:24px}
+.gb-hook-shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(250,247,242,.45) 50%,transparent 70%);transform:translateX(-120%);animation:gbShine 3.4s ease-in-out infinite}
+@keyframes gbShine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.gb-hook{transform-origin:top center;animation:gbSwing 5.5s ease-in-out infinite}
+@keyframes gbSwing{0%,100%{transform:rotate(2.4deg)}50%{transform:rotate(-2.4deg)}}
+.gb-hook-tag{margin-top:.35rem;background:var(--terra,#D96B52);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.02em;padding:.28rem .6rem;border-radius:999px;max-width:128px;text-align:center;line-height:1.25;box-shadow:0 8px 18px -8px rgba(143,58,32,.7)}
+@media (max-width:640px){
+  /* Mobile: hook moves to the SIDE edge (mid-screen) — it must never
+     cover the header cart / menu buttons or the top ribbon. */
+  .gb-hook{top:44%;align-items:center;gap:.35rem}
+  .gb-hook--right{right:0;left:auto;flex-direction:row-reverse;transform-origin:right center}
+  .gb-hook--left{left:0;right:auto;flex-direction:row;transform-origin:left center}
+  .gb-hook-rope{width:16px;height:2px;flex:none;background:repeating-linear-gradient(90deg,#8F3A20 0 5px,#D96B52 5px 10px)}
+  .gb-hook-charm{width:40px;height:40px;flex:none}
+  .gb-hook-tag{font-size:.6rem;max-width:88px;margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){.gb-hook,.gb-hook-shine,.gb-wa-float{animation:none}}
+
+/* ---------- Promo + campaign modals ---------- */
+.gb-promo-modal,.gb-campaign{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:1rem}
+.gb-promo-modal[hidden]{display:none!important}
+.gb-campaign{visibility:hidden}.gb-campaign.show{visibility:visible}
+.gb-promo-backdrop,.gb-campaign-backdrop{position:absolute;inset:0;background:rgba(44,37,35,.55)}
+.gb-promo-card,.gb-campaign-card{position:relative;background:var(--cream,#FAF7F2);border-radius:24px;max-width:520px;width:100%;padding:2rem;box-shadow:0 30px 60px -20px rgba(44,37,35,.5);opacity:0;transform:translateY(16px) scale(.98);transition:opacity .25s ease,transform .25s ease;max-height:88vh;overflow:auto}
+.gb-promo-modal.show .gb-promo-card,.gb-campaign.show .gb-campaign-card{opacity:1;transform:none}
+.gb-promo-close,.gb-campaign-close{position:absolute;top:.9rem;right:.9rem;background:none;border:none;cursor:pointer;color:var(--charcoal);padding:.3rem}
+.gb-promo-close svg,.gb-campaign-close svg{width:20px;height:20px}
+.gb-promo-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#AE4527}
+.gb-promo-card h2,.gb-campaign-card h2{font-family:var(--font-display,Georgia,serif);font-size:1.6rem;margin:.6rem 0 .7rem}
+.gb-promo-card p,.gb-campaign-card p{color:var(--ink-soft,#5A4F4A);margin:0 0 1rem}
+.gb-promo-feats{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.4rem}
+.gb-promo-feats li{padding-left:1.4rem;position:relative;font-size:.94rem}
+.gb-promo-feats li::before{content:"";position:absolute;left:0;top:.42em;width:.55em;height:.55em;border-radius:50%;background:var(--terra,#D96B52)}
+.gb-promo-ctas{display:flex;gap:.6rem;flex-wrap:wrap}
+.gb-promo-note{font-size:.8rem;margin-top:1rem}
+.gb-campaign-card img{width:100%;height:180px;object-fit:cover;border-radius:14px;margin-bottom:1rem}
+
+/* ---------- Cookie banner ---------- */
+.gb-cookie{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:190;background:var(--charcoal,#2C2523);color:#FAF7F2;border-radius:18px;padding:1rem 1.1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;box-shadow:0 20px 40px -16px rgba(44,37,35,.5);opacity:0;transform:translateY(16px);transition:opacity .3s ease,transform .3s ease;max-width:880px;margin-inline:auto}
+.gb-cookie.show{opacity:1;transform:none}
+.gb-cookie p{flex:1;min-width:240px;margin:0;font-size:.9rem}
+.gb-cookie a{color:#F2BBA4;text-decoration:underline}
+.gb-cookie-btns{display:flex;gap:.5rem}
+.gb-cookie .btn--ghost{color:#FAF7F2;border-color:rgba(250,247,242,.5)}
+
+/* ---------- Journal / blog ---------- */
+.gb-journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.gb-post{background:var(--paper,#FFFDF8);border:1px solid var(--line,rgba(44,37,35,.14));border-radius:20px;overflow:hidden}
+.gb-post img{width:100%;height:170px;object-fit:cover}
+.gb-post>div{padding:1.1rem 1.2rem 1.3rem}
+.gb-post time{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#AE4527}
+.gb-post h3{font-size:1.2rem;margin:.45rem 0 .5rem}
+.gb-post p{color:var(--ink-soft,#5A4F4A);font-size:.94rem;margin:0}
+
+/* ---------- Checkout coupon / payments ---------- */
+.gb-coupon{margin-top:1.1rem;border:1px dashed var(--line-strong,rgba(44,37,35,.3));border-radius:14px;padding:.9rem 1rem}
+.gb-coupon label{font-weight:650;font-size:.9rem;display:block;margin-bottom:.5rem}
+.gb-coupon-row{display:flex;gap:.5rem}
+.gb-coupon-row input{flex:1;border:1.5px solid var(--line-strong,rgba(44,37,35,.3));border-radius:10px;padding:.55rem .8rem;background:#fff;text-transform:uppercase}
+.gb-coupon-msg{font-size:.86rem;margin:.5rem 0 0}
+.gb-ship-note{font-size:.86rem;color:var(--ink-soft,#5A4F4A);margin:.6rem 0 0}
+.gb-pay-note{font-size:.88rem;color:var(--ink-soft,#5A4F4A);margin-top:.7rem}
+
+/* ---------- Legal pages ---------- */
+.legal-body{max-width:780px}
+.legal-body h2{font-size:1.35rem;margin:1.8rem 0 .6rem}
+.legal-body p{color:var(--ink-soft,#5A4F4A);margin:0 0 .9rem}
+.legal-meta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;color:var(--ink-soft,#5A4F4A);font-size:.88rem;margin-bottom:1.4rem}
+.gb-draft-notice{background:#F5E0D4;border:1px solid #D96B52;color:#8F3A20;border-radius:12px;padding:.8rem 1rem;margin-bottom:1.2rem;font-size:.92rem}
+.footer-legal h4{color:inherit}
+@media print{.site-header,.site-footer,.gb-wa-float,.gb-hook,.gb-cookie,.demo-ribbon{display:none!important}.legal-body{max-width:none}}
+
+/* ---------- Product share buttons ---------- */
+.gb-share{display:flex;align-items:center;gap:.55rem;margin-top:1.1rem}
+.gb-share span{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft,#5A4F4A)}
+.gb-share a,.gb-share button{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--emerald,#1E3F32);color:#FAF7F2;border:none;cursor:pointer}
+.gb-share a:hover,.gb-share button:hover{background:var(--terra-dark,#AE4527);color:#fff}
+.gb-share svg{width:19px;height:19px}
+.gb-post h3 a{color:inherit;text-decoration:none}
+.gb-post h3 a:hover{color:var(--terra-dark,#AE4527)}
+.post-hero{width:100%;max-height:420px;object-fit:cover;border-radius:20px;margin-bottom:1.6rem}
+.post-body{max-width:780px}

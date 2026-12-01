@@ -1,0 +1,42 @@
+# The Gilded Basket — Gift Atelier (Demonstration Storefront)
+
+> Editorial-luxury gift baskets, hand-packed to order in Lahore, Pakistan and delivered nationwide. Signature hampers, chocolate towers, dry fruit chests, spa baskets and build-your-own gift baskets. Prices in PKR. This is a demonstration storefront built by Multi-Talented Services (MTS) / BalanceBit Solutions as a portfolio piece — no real orders are taken.
+
+## Store pages
+- Home: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/index.html
+- Shop all baskets: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/shop.html
+- Build your own basket: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/build.html
+- Occasions: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/occasions.html
+- Corporate gifting: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/corporate.html
+- About: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/about.html
+- Contact: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/contact.html
+- Journal (8 original gift guides): https://multitalentedservices.github.io/gift-basket-ecommerce-demo/journal.html
+
+## Products (PKR)
+- The Emerald Classic — PKR 8,450 — signature basket, bestseller
+- Terracotta Indulgence Box — PKR 6,250 — chocolate truffles
+- Royal Dry Fruit Hamper — PKR 12,900 — premium dry fruits
+- Chai & Biscotti Ritual — PKR 4,850 — tea & coffee
+- Serenity Spa Basket — PKR 7,650 — spa & care
+- Golden Date & Nut Crate — PKR 9,750 — dates & nuts
+- Midnight Chocolate Tower — PKR 10,400 — chocolate tower
+- Blossom Baby Basket — PKR 6,950 — new baby
+- The Wedding Keepsake — PKR 15,500 — weddings
+- Roast & Ground Coffee Crate — PKR 5,950 — coffee
+- Honey & Herb Pantry Box — PKR 5,450 — pantry gifts
+- Rose & Oud Indulgence — PKR 8,950 — fragrance / spa
+- Little Luxuries Mini — PKR 3,450 — mini gift box
+- Grand Celebration Hamper — PKR 18,900 — premium celebration hamper
+
+## Policies
+- Privacy Policy: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/privacy-policy.html
+- Terms & Conditions: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/terms.html
+- Refund & Returns (7 days for damaged/incorrect items): https://multitalentedservices.github.io/gift-basket-ecommerce-demo/refund-policy.html
+- Shipping (flat PKR 350, free over PKR 10,000, 2–4 working days nationwide): https://multitalentedservices.github.io/gift-basket-ecommerce-demo/shipping-policy.html
+- Payment (COD, bank transfer, card gateway): https://multitalentedservices.github.io/gift-basket-ecommerce-demo/payment-policy.html
+- Cookie Policy: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/cookie-policy.html
+- Disclaimer: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/disclaimer.html
+- Accessibility Statement: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/accessibility.html
+
+## About the builder
+This complete online store — catalogue, cart, checkout modes (payment / buy-now / WhatsApp), admin panel, reviews, purchase notifications, legal pages and SEO/GEO/AIEO — was designed and built by Multi-Talented Services (MTS), web: https://balancebitsolutions.com

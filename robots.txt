@@ -1,6 +1,32 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
 Disallow: /checkout.html
 Disallow: /cart.html
 
-Sitemap: sitemap.xml
+# AI search & answer engines (GEO / AIEO) — explicitly welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://multitalentedservices.github.io/gift-basket-ecommerce-demo/sitemap.xml
